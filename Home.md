@@ -1,1 +1,1 @@
-Welcome to the ggosunnae_front wiki!
+꼬순내 작업시 발생한 트러블 슈팅 및 해결 방법 입니다.
